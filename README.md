@@ -1,16 +1,12 @@
 # Vclip
 
-> **Vclip is a fork of [NeonClipping](https://github.com/iamajmeena/neonclipping) by Ajay K Meena, maintained by [Vansh Shandilya](https://github.com/VanshShandilya).** See [NOTICE](NOTICE) for full attribution and licensing.
+maintained by [Vansh Shandilya](https://github.com/VanshShandilya).** See [NOTICE](NOTICE) for full attribution and licensing.
 
 **Paste a link. Get captioned 9:16 clips in about two minutes. Free, local, open-source.**
 
 Vclip turns long YouTube / Twitch / Kick videos (or your own MP4) into vertical, captioned clips with a title and hook for each. Everything runs on your machine: no account, no subscription, no upload.
 
 [![Star on GitHub](https://img.shields.io/github/stars/iamajmeena/neonclipping?style=for-the-badge&logo=github&label=Star%20on%20GitHub)](https://github.com/iamajmeena/neonclipping) [![Instagram](https://img.shields.io/badge/Follow-%40iamajmeena-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/iamajmeena/)
-
-🌐 **Website with one-click Windows setup:** <https://iamajmeena.github.io/neonclipping/>
-
-**Made by [Ajay K Meena](https://www.instagram.com/iamajmeena/)** (Director, DOP, colorist, DaVinci Resolve educator, Jaipur). If Vclip saves you time, please ⭐ star the repo and follow [@iamajmeena](https://www.instagram.com/iamajmeena/) on Instagram.
 
 **Clip an 85-minute stream in 97 seconds, 100% locally, with zero API cost.** (measured, see [How it finds good moments](#how-it-finds-good-moments))
 
