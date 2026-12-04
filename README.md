@@ -1,6 +1,6 @@
 # Vclip
 
-maintained by [Vansh Shandilya](https://github.com/VanshShandilya).** See [NOTICE](NOTICE) for full attribution and licensing.
+> **Vclip is a fork of [NeonClipping](https://github.com/iamajmeena/neonclipping) by Ajay K Meena, maintained by [Vansh Shandilya](https://github.com/VanshShandilya).** See [NOTICE](NOTICE) for full attribution and licensing.
 
 **Paste a link. Get captioned 9:16 clips in about two minutes. Free, local, open-source.**
 
